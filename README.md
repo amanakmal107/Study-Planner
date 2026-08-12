@@ -1,16 +1,31 @@
-# React + Vite
+# Study Planner - AI-Powered Study Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive, AI-powered study planner application built with React, Vite, and custom styling. Features include intelligent study plan generation, AI chat assistance, Pomodoro timer, progress tracking, and interactive subject management.
 
-Currently, two official plugins are available:
+## Features
+- **AI Study Assistant & Chat**: Chat with AI for study recommendations, explanation of concepts, and planning advice.
+- **Interactive Dashboard**: View weekly metrics, study streak, hours completed, and progress graphs.
+- **Subject & Task Planner**: Track topics, completion progress, and prioritize subjects.
+- **Pomodoro Timer**: Integrated focus timer with custom session and break controls.
+- **Interactive Calendar**: Visual overview of study sessions and deadlines.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting Started
 
-## React Compiler
+### Prerequisites
+- Node.js (v18 or higher recommended)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Installation
+```bash
+npm install
+```
 
-## Expanding the Oxlint configuration
+### Running Locally
+```bash
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Build for Production
+```bash
+npm run build
+```
+
